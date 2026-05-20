@@ -1,0 +1,695 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text></text>
+    </name>
+    <page id="n0">
+      <place id="ent_task_Record_Service_Entry_Sheet">
+        <name>
+          <text>ent_task_Record_Service_Entry_Sheet</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Incomplete">
+        <name>
+          <text>ent_task_SRM_Incomplete</text>
+        </name>
+      </place>
+      <place id="exi_task_Cancel_Goods_Receipt">
+        <name>
+          <text>exi_task_Cancel_Goods_Receipt</text>
+        </name>
+      </place>
+      <place id="ent_task_Receive_Order_Confirmation">
+        <name>
+          <text>ent_task_Receive_Order_Confirmation</text>
+        </name>
+      </place>
+      <place id="exi_task_Record_Service_Entry_Sheet">
+        <name>
+          <text>exi_task_Record_Service_Entry_Sheet</text>
+        </name>
+      </place>
+      <place id="exi_task_Change_Rejection_Indicator">
+        <name>
+          <text>exi_task_Change_Rejection_Indicator</text>
+        </name>
+      </place>
+      <place id="ent_task_Update_Order_Confirmation">
+        <name>
+          <text>ent_task_Update_Order_Confirmation</text>
+        </name>
+      </place>
+      <place id="ent_task_Delete_Purchase_Order_Item">
+        <name>
+          <text>ent_task_Delete_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="exi_task_Delete_Purchase_Order_Item">
+        <name>
+          <text>exi_task_Delete_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="exi_start">
+        <name>
+          <text>exi_start</text>
+        </name>
+      </place>
+      <place id="ent_task_Set_Payment_Block">
+        <name>
+          <text>ent_task_Set_Payment_Block</text>
+        </name>
+      </place>
+      <place id="exi_task_Set_Payment_Block">
+        <name>
+          <text>exi_task_Set_Payment_Block</text>
+        </name>
+      </place>
+      <place id="ent_task_Change_Quantity">
+        <name>
+          <text>ent_task_Change_Quantity</text>
+        </name>
+      </place>
+      <place id="ent_task_Change_Final_Invoice_Indicator">
+        <name>
+          <text>ent_task_Change_Final_Invoice_Indicator</text>
+        </name>
+      </place>
+      <place id="exi_task_Change_Final_Invoice_Indicator">
+        <name>
+          <text>exi_task_Change_Final_Invoice_Indicator</text>
+        </name>
+      </place>
+      <place id="exi_task_Change_Quantity">
+        <name>
+          <text>exi_task_Change_Quantity</text>
+        </name>
+      </place>
+      <place id="ent_task_Reactivate_Purchase_Order_Item">
+        <name>
+          <text>ent_task_Reactivate_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="exi_task_SRM_Transfer_Failed_(E.Sys.)">
+        <name>
+          <text>exi_task_SRM_Transfer_Failed_(E.Sys.)</text>
+        </name>
+      </place>
+      <place id="ent_task_Remove_Payment_Block">
+        <name>
+          <text>ent_task_Remove_Payment_Block</text>
+        </name>
+      </place>
+      <place id="exi_task_Remove_Payment_Block">
+        <name>
+          <text>exi_task_Remove_Payment_Block</text>
+        </name>
+      </place>
+      <place id="ent_task_Create_Purchase_Requisition_Item">
+        <name>
+          <text>ent_task_Create_Purchase_Requisition_Item</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Ordered">
+        <name>
+          <text>ent_task_SRM_Ordered</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Deleted">
+        <name>
+          <text>ent_task_SRM_Deleted</text>
+        </name>
+      </place>
+      <place id="exi_task_SRM_Ordered">
+        <name>
+          <text>exi_task_SRM_Ordered</text>
+        </name>
+      </place>
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="exi_task_Update_Order_Confirmation">
+        <name>
+          <text>exi_task_Update_Order_Confirmation</text>
+        </name>
+      </place>
+      <place id="ent_task_Cancel_Invoice_Receipt">
+        <name>
+          <text>ent_task_Cancel_Invoice_Receipt</text>
+        </name>
+      </place>
+      <place id="exi_task_SRM_Deleted">
+        <name>
+          <text>exi_task_SRM_Deleted</text>
+        </name>
+      </place>
+      <place id="ent_task_Cancel_Subsequent_Invoice">
+        <name>
+          <text>ent_task_Cancel_Subsequent_Invoice</text>
+        </name>
+      </place>
+      <place id="exi_task_Cancel_Subsequent_Invoice">
+        <name>
+          <text>exi_task_Cancel_Subsequent_Invoice</text>
+        </name>
+      </place>
+      <place id="ent_task_Change_Delivery_Indicator">
+        <name>
+          <text>ent_task_Change_Delivery_Indicator</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Change_was_Transmitted">
+        <name>
+          <text>ent_task_SRM_Change_was_Transmitted</text>
+        </name>
+      </place>
+      <place id="exi_task_SRM_Change_was_Transmitted">
+        <name>
+          <text>exi_task_SRM_Change_was_Transmitted</text>
+        </name>
+      </place>
+      <place id="ent_task_Vendor_creates_invoice">
+        <name>
+          <text>ent_task_Vendor_creates_invoice</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="ent_task_Change_Approval_for_Purchase_Order">
+        <name>
+          <text>ent_task_Change_Approval_for_Purchase_Order</text>
+        </name>
+      </place>
+      <place id="ent_end">
+        <name>
+          <text>ent_end</text>
+        </name>
+      </place>
+      <place id="ent_task_Record_Subsequent_Invoice">
+        <name>
+          <text>ent_task_Record_Subsequent_Invoice</text>
+        </name>
+      </place>
+      <place id="ent_task_Change_Currency">
+        <name>
+          <text>ent_task_Change_Currency</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Created">
+        <name>
+          <text>ent_task_SRM_Created</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_In_Transfer_to_Execution_Syst.">
+        <name>
+          <text>ent_task_SRM_In_Transfer_to_Execution_Syst.</text>
+        </name>
+      </place>
+      <place id="ent_task_Block_Purchase_Order_Item">
+        <name>
+          <text>ent_task_Block_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="exi_task_Change_Approval_for_Purchase_Order">
+        <name>
+          <text>exi_task_Change_Approval_for_Purchase_Order</text>
+        </name>
+      </place>
+      <place id="exi_task_Record_Subsequent_Invoice">
+        <name>
+          <text>exi_task_Record_Subsequent_Invoice</text>
+        </name>
+      </place>
+      <place id="exi_task_Change_Currency">
+        <name>
+          <text>exi_task_Change_Currency</text>
+        </name>
+      </place>
+      <place id="ent_task_Release_Purchase_Requisition">
+        <name>
+          <text>ent_task_Release_Purchase_Requisition</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Complete">
+        <name>
+          <text>ent_task_SRM_Complete</text>
+        </name>
+      </place>
+      <place id="exi_task_Block_Purchase_Order_Item">
+        <name>
+          <text>exi_task_Block_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Document_Completed">
+        <name>
+          <text>ent_task_SRM_Document_Completed</text>
+        </name>
+      </place>
+      <place id="exi_task_SRM_Document_Completed">
+        <name>
+          <text>exi_task_SRM_Document_Completed</text>
+        </name>
+      </place>
+      <place id="exi_task_SRM_Held">
+        <name>
+          <text>exi_task_SRM_Held</text>
+        </name>
+      </place>
+      <place id="exi_task_Release_Purchase_Requisition">
+        <name>
+          <text>exi_task_Release_Purchase_Requisition</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Transfer_Failed_(E.Sys.)">
+        <name>
+          <text>ent_task_SRM_Transfer_Failed_(E.Sys.)</text>
+        </name>
+      </place>
+      <place id="exi_task_Vendor_creates_invoice">
+        <name>
+          <text>exi_task_Vendor_creates_invoice</text>
+        </name>
+      </place>
+      <place id="ent_task_Record_Invoice_Receipt">
+        <name>
+          <text>ent_task_Record_Invoice_Receipt</text>
+        </name>
+      </place>
+      <place id="exi_task_Change_Storage_Location">
+        <name>
+          <text>exi_task_Change_Storage_Location</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Held">
+        <name>
+          <text>ent_task_SRM_Held</text>
+        </name>
+      </place>
+      <place id="ent_task_Record_Goods_Receipt">
+        <name>
+          <text>ent_task_Record_Goods_Receipt</text>
+        </name>
+      </place>
+      <place id="ent_task_Change_Price">
+        <name>
+          <text>ent_task_Change_Price</text>
+        </name>
+      </place>
+      <place id="exi_task_Change_payment_term">
+        <name>
+          <text>exi_task_Change_payment_term</text>
+        </name>
+      </place>
+      <place id="ent_task_Clear_Invoice">
+        <name>
+          <text>ent_task_Clear_Invoice</text>
+        </name>
+      </place>
+      <place id="exi_task_SRM_Transaction_Completed">
+        <name>
+          <text>exi_task_SRM_Transaction_Completed</text>
+        </name>
+      </place>
+      <place id="ent_task_Create_Purchase_Order_Item">
+        <name>
+          <text>ent_task_Create_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="exi_task_Record_Goods_Receipt">
+        <name>
+          <text>exi_task_Record_Goods_Receipt</text>
+        </name>
+      </place>
+      <place id="ent_task_Release_Purchase_Order">
+        <name>
+          <text>ent_task_Release_Purchase_Order</text>
+        </name>
+      </place>
+      <place id="exi_task_Release_Purchase_Order">
+        <name>
+          <text>exi_task_Release_Purchase_Order</text>
+        </name>
+      </place>
+      <place id="exi_task_Create_Purchase_Order_Item">
+        <name>
+          <text>exi_task_Create_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="ent_task_SRM_Awaiting_Approval">
+        <name>
+          <text>ent_task_SRM_Awaiting_Approval</text>
+        </name>
+      </place>
+      <place id="exi_task_Cancel_Invoice_Receipt">
+        <name>
+          <text>exi_task_Cancel_Invoice_Receipt</text>
+        </name>
+      </place>
+      <place id="ent_task_Vendor_creates_debit_memo">
+        <name>
+          <text>ent_task_Vendor_creates_debit_memo</text>
+        </name>
+      </place>
+      <place id="exi_task_Reactivate_Purchase_Order_Item">
+        <name>
+          <text>exi_task_Reactivate_Purchase_Order_Item</text>
+        </name>
+      </place>
+      <place id="ent_task_Cancel_Goods_Receipt">
+        <name>
+          <text>ent_task_Cancel_Goods_Receipt</text>
+        </name>
+      </place>
+      <place id="exi_task_Vendor_creates_debit_memo">
+        <name>
+          <text>exi_task_Vendor_creates_debit_memo</text>
+        </name>
+      </place>
+      <transition id="task_Reactivate_Purchase_Order_Item">
+        <name>
+          <text>Reactivate Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Document_Completed">
+        <name>
+          <text>SRM: Document Completed</text>
+        </name>
+      </transition>
+      <transition id="end">
+        <name>
+          <text>end</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="0b1094d2-0bac-48a8-8653-e9a79be090ac"/>
+      </transition>
+      <transition id="task_Create_Purchase_Requisition_Item">
+        <name>
+          <text>Create Purchase Requisition Item</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Awaiting_Approval">
+        <name>
+          <text>SRM: Awaiting Approval</text>
+        </name>
+      </transition>
+      <transition id="task_Release_Purchase_Requisition">
+        <name>
+          <text>Release Purchase Requisition</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Created">
+        <name>
+          <text>SRM: Created</text>
+        </name>
+      </transition>
+      <transition id="task_Cancel_Invoice_Receipt">
+        <name>
+          <text>Cancel Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_In_Transfer_to_Execution_Syst.">
+        <name>
+          <text>SRM: In Transfer to Execution Syst.</text>
+        </name>
+      </transition>
+      <transition id="task_Update_Order_Confirmation">
+        <name>
+          <text>Update Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="task_Change_payment_term">
+        <name>
+          <text>Change payment term</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Change_was_Transmitted">
+        <name>
+          <text>SRM: Change was Transmitted</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Deleted">
+        <name>
+          <text>SRM: Deleted</text>
+        </name>
+      </transition>
+      <transition id="e722ae76-0d69-4008-9bc7-22ba2332e916">
+        <name>
+          <text>e722ae76-0d69-4008-9bc7-22ba2332e916</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="2eac7a4a-13f2-4286-ac4f-5b8603cf356a"/>
+      </transition>
+      <transition id="task_Change_Approval_for_Purchase_Order">
+        <name>
+          <text>Change Approval for Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="task_Change_Price">
+        <name>
+          <text>Change Price</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Held">
+        <name>
+          <text>SRM: Held</text>
+        </name>
+      </transition>
+      <transition id="task_Delete_Purchase_Order_Item">
+        <name>
+          <text>Delete Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Complete">
+        <name>
+          <text>SRM: Complete</text>
+        </name>
+      </transition>
+      <transition id="task_Set_Payment_Block">
+        <name>
+          <text>Set Payment Block</text>
+        </name>
+      </transition>
+      <transition id="task_Clear_Invoice">
+        <name>
+          <text>Clear Invoice</text>
+        </name>
+      </transition>
+      <transition id="task_Record_Subsequent_Invoice">
+        <name>
+          <text>Record Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="task_Cancel_Goods_Receipt">
+        <name>
+          <text>Cancel Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="task_Record_Invoice_Receipt">
+        <name>
+          <text>Record Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Transaction_Completed">
+        <name>
+          <text>SRM: Transaction Completed</text>
+        </name>
+      </transition>
+      <transition id="task_Block_Purchase_Order_Item">
+        <name>
+          <text>Block Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="task_Remove_Payment_Block">
+        <name>
+          <text>Remove Payment Block</text>
+        </name>
+      </transition>
+      <transition id="task_Record_Goods_Receipt">
+        <name>
+          <text>Record Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="task_Change_Quantity">
+        <name>
+          <text>Change Quantity</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Transfer_Failed_(E.Sys.)">
+        <name>
+          <text>SRM: Transfer Failed (E.Sys.)</text>
+        </name>
+      </transition>
+      <transition id="task_Record_Service_Entry_Sheet">
+        <name>
+          <text>Record Service Entry Sheet</text>
+        </name>
+      </transition>
+      <transition id="task_Change_Rejection_Indicator">
+        <name>
+          <text>Change Rejection Indicator</text>
+        </name>
+      </transition>
+      <transition id="task_Change_Delivery_Indicator">
+        <name>
+          <text>Change Delivery Indicator</text>
+        </name>
+      </transition>
+      <transition id="task_Receive_Order_Confirmation">
+        <name>
+          <text>Receive Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="task_Cancel_Subsequent_Invoice">
+        <name>
+          <text>Cancel Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="task_Vendor_creates_debit_memo">
+        <name>
+          <text>Vendor creates debit memo</text>
+        </name>
+      </transition>
+      <transition id="task_Change_Currency">
+        <name>
+          <text>Change Currency</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Incomplete">
+        <name>
+          <text>SRM: Incomplete</text>
+        </name>
+      </transition>
+      <transition id="task_Create_Purchase_Order_Item">
+        <name>
+          <text>Create Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="task_SRM_Ordered">
+        <name>
+          <text>SRM: Ordered</text>
+        </name>
+      </transition>
+      <transition id="task_Change_Final_Invoice_Indicator">
+        <name>
+          <text>Change Final Invoice Indicator</text>
+        </name>
+      </transition>
+      <transition id="task_Release_Purchase_Order">
+        <name>
+          <text>Release Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="task_Vendor_creates_invoice">
+        <name>
+          <text>Vendor creates invoice</text>
+        </name>
+      </transition>
+      <transition id="task_Change_Storage_Location">
+        <name>
+          <text>Change Storage Location</text>
+        </name>
+      </transition>
+      <arc id="140398678027264" source="ent_task_Create_Purchase_Requisition_Item" target="task_Create_Purchase_Requisition_Item"/>
+      <arc id="140398678017040" source="task_Record_Service_Entry_Sheet" target="exi_task_Record_Service_Entry_Sheet"/>
+      <arc id="140398678026256" source="ent_task_Change_Final_Invoice_Indicator" target="task_Change_Final_Invoice_Indicator"/>
+      <arc id="140398678030864" source="task_SRM_Document_Completed" target="exi_task_SRM_Document_Completed"/>
+      <arc id="140398678021648" source="ent_end" target="end"/>
+      <arc id="140398677965856" source="ent_task_Reactivate_Purchase_Order_Item" target="task_Reactivate_Purchase_Order_Item"/>
+      <arc id="140398678019104" source="task_SRM_Deleted" target="exi_task_SRM_Deleted"/>
+      <arc id="140398677955632" source="ent_task_Cancel_Invoice_Receipt" target="task_Cancel_Invoice_Receipt"/>
+      <arc id="140398678021168" source="ent_task_SRM_In_Transfer_to_Execution_Syst." target="task_SRM_In_Transfer_to_Execution_Syst."/>
+      <arc id="140398678152240" source="ent_task_Change_Approval_for_Purchase_Order" target="task_Change_Approval_for_Purchase_Order"/>
+      <arc id="140398678158384" source="exi_task_Delete_Purchase_Order_Item" target="task_SRM_Transaction_Completed"/>
+      <arc id="140398677963840" source="task_Release_Purchase_Requisition" target="exi_task_Release_Purchase_Requisition"/>
+      <arc id="140398678157376" source="exi_task_Create_Purchase_Order_Item" target="task_Change_payment_term"/>
+      <arc id="140398678028368" source="task_Cancel_Goods_Receipt" target="exi_task_Cancel_Goods_Receipt"/>
+      <arc id="140398678147152" source="task_SRM_Held" target="exi_task_SRM_Held"/>
+      <arc id="140398678154832" source="ent_task_Record_Goods_Receipt" target="task_Record_Goods_Receipt"/>
+      <arc id="140398678159440" source="task_Receive_Order_Confirmation" target="ent_task_Update_Order_Confirmation"/>
+      <arc id="140398678021216" source="ent_task_Record_Invoice_Receipt" target="task_Record_Invoice_Receipt"/>
+      <arc id="140398678152288" source="task_Change_Approval_for_Purchase_Order" target="exi_task_Change_Approval_for_Purchase_Order"/>
+      <arc id="140398678161504" source="exi_task_Delete_Purchase_Order_Item" target="task_Change_Rejection_Indicator"/>
+      <arc id="140398678027888" source="task_Cancel_Subsequent_Invoice" target="exi_task_Cancel_Subsequent_Invoice"/>
+      <arc id="140398678148208" source="task_Delete_Purchase_Order_Item" target="exi_task_Delete_Purchase_Order_Item"/>
+      <arc id="140398678016128" source="task_Cancel_Invoice_Receipt" target="exi_task_Cancel_Invoice_Receipt"/>
+      <arc id="140398678031488" source="ent_task_Vendor_creates_invoice" target="task_Vendor_creates_invoice"/>
+      <arc id="140398678154880" source="task_Record_Goods_Receipt" target="exi_task_Record_Goods_Receipt"/>
+      <arc id="140398678032016" source="ent_task_Release_Purchase_Order" target="task_Release_Purchase_Order"/>
+      <arc id="140398678025872" source="ent_task_Cancel_Goods_Receipt" target="task_Cancel_Goods_Receipt"/>
+      <arc id="140398678021264" source="ent_task_SRM_Incomplete" target="task_SRM_Incomplete"/>
+      <arc id="140398678150800" source="source" target="e722ae76-0d69-4008-9bc7-22ba2332e916"/>
+      <arc id="140398678026400" source="task_Change_Final_Invoice_Indicator" target="exi_task_Change_Final_Invoice_Indicator"/>
+      <arc id="140398678018720" source="task_Release_Purchase_Order" target="exi_task_Release_Purchase_Order"/>
+      <arc id="140398678024864" source="ent_task_Vendor_creates_debit_memo" target="task_Vendor_creates_debit_memo"/>
+      <arc id="140398678021792" source="ent_task_SRM_Awaiting_Approval" target="task_SRM_Awaiting_Approval"/>
+      <arc id="140398678151328" source="task_SRM_Created" target="ent_task_SRM_Incomplete"/>
+      <arc id="140398678158000" source="task_SRM_Complete" target="ent_task_SRM_Awaiting_Approval"/>
+      <arc id="140398678021312" source="ent_task_SRM_Held" target="task_SRM_Held"/>
+      <arc id="140398677951696" source="ent_task_Create_Purchase_Order_Item" target="task_Create_Purchase_Order_Item"/>
+      <arc id="140398678147296" source="task_SRM_Change_was_Transmitted" target="exi_task_SRM_Change_was_Transmitted"/>
+      <arc id="140398678162656" source="task_Change_Delivery_Indicator" target="ent_task_Change_Final_Invoice_Indicator"/>
+      <arc id="140398687059696" source="task_Change_Quantity" target="exi_task_Change_Quantity"/>
+      <arc id="140398678016752" source="ent_task_Record_Service_Entry_Sheet" target="task_Record_Service_Entry_Sheet"/>
+      <arc id="140398678158576" source="task_SRM_In_Transfer_to_Execution_Syst." target="ent_task_SRM_Transfer_Failed_(E.Sys.)"/>
+      <arc id="140398677956352" source="ent_task_Release_Purchase_Requisition" target="task_Release_Purchase_Requisition"/>
+      <arc id="140398678024960" source="ent_task_Receive_Order_Confirmation" target="task_Receive_Order_Confirmation"/>
+      <arc id="140398678017280" source="ent_task_Change_Price" target="task_Change_Price"/>
+      <arc id="140398678019344" source="ent_task_Update_Order_Confirmation" target="task_Update_Order_Confirmation"/>
+      <arc id="140398678023952" source="task_Record_Subsequent_Invoice" target="exi_task_Record_Subsequent_Invoice"/>
+      <arc id="140398678031632" source="task_Vendor_creates_invoice" target="exi_task_Vendor_creates_invoice"/>
+      <arc id="140398678150944" source="ent_task_SRM_Change_was_Transmitted" target="task_SRM_Change_was_Transmitted"/>
+      <arc id="140398678017328" source="task_Change_Rejection_Indicator" target="exi_task_Change_Rejection_Indicator"/>
+      <arc id="140398678021936" source="ent_task_Record_Subsequent_Invoice" target="task_Record_Subsequent_Invoice"/>
+      <arc id="140398678027072" source="task_Change_payment_term" target="exi_task_Change_payment_term"/>
+      <arc id="140398678153536" source="ent_task_SRM_Complete" target="task_SRM_Complete"/>
+      <arc id="140398678161216" source="task_SRM_Incomplete" target="ent_task_SRM_Held"/>
+      <arc id="140398678018384" source="task_Set_Payment_Block" target="exi_task_Set_Payment_Block"/>
+      <arc id="140398678026064" source="task_Vendor_creates_debit_memo" target="exi_task_Vendor_creates_debit_memo"/>
+      <arc id="140398678149456" source="ent_task_Remove_Payment_Block" target="task_Remove_Payment_Block"/>
+      <arc id="140398678160208" source="task_Change_Price" target="ent_task_Change_Currency"/>
+      <arc id="140398678161744" source="exi_task_Create_Purchase_Order_Item" target="task_Change_Storage_Location"/>
+      <arc id="140398678018912" source="ent_task_SRM_Ordered" target="task_SRM_Ordered"/>
+      <arc id="140398678029664" source="ent_task_Change_Currency" target="task_Change_Currency"/>
+      <arc id="140398678027120" source="ent_task_Block_Purchase_Order_Item" target="task_Block_Purchase_Order_Item"/>
+      <arc id="140398678017904" source="ent_task_Set_Payment_Block" target="task_Set_Payment_Block"/>
+      <arc id="140398677964656" source="task_SRM_Transfer_Failed_(E.Sys.)" target="exi_task_SRM_Transfer_Failed_(E.Sys.)"/>
+      <arc id="140398678019440" source="task_Update_Order_Confirmation" target="exi_task_Update_Order_Confirmation"/>
+      <arc id="140398678030720" source="ent_task_SRM_Document_Completed" target="task_SRM_Document_Completed"/>
+      <arc id="140398687234448" source="ent_task_Change_Quantity" target="task_Change_Quantity"/>
+      <arc id="140398678159248" source="end" target="sink"/>
+      <arc id="140398678031776" source="task_SRM_Transaction_Completed" target="exi_task_SRM_Transaction_Completed"/>
+      <arc id="140398678019488" source="task_SRM_Ordered" target="exi_task_SRM_Ordered"/>
+      <arc id="140398678025632" source="task_Change_Storage_Location" target="exi_task_Change_Storage_Location"/>
+      <arc id="140398678156704" source="task_SRM_Awaiting_Approval" target="ent_task_SRM_Document_Completed"/>
+      <arc id="140398678029232" source="ent_task_SRM_Created" target="task_SRM_Created"/>
+      <arc id="140398678163376" source="task_Record_Invoice_Receipt" target="ent_task_Set_Payment_Block"/>
+      <arc id="140398678157232" source="e722ae76-0d69-4008-9bc7-22ba2332e916" target="exi_start"/>
+      <arc id="140398678019008" source="ent_task_SRM_Deleted" target="task_SRM_Deleted"/>
+      <arc id="140398678020544" source="ent_task_Change_Delivery_Indicator" target="task_Change_Delivery_Indicator"/>
+      <arc id="140398677961680" source="ent_task_SRM_Transfer_Failed_(E.Sys.)" target="task_SRM_Transfer_Failed_(E.Sys.)"/>
+      <arc id="140398677960144" source="task_Create_Purchase_Order_Item" target="exi_task_Create_Purchase_Order_Item"/>
+      <arc id="140398678162896" source="task_Clear_Invoice" target="ent_task_Record_Subsequent_Invoice"/>
+      <arc id="140398678161360" source="task_Create_Purchase_Requisition_Item" target="ent_task_Release_Purchase_Requisition"/>
+      <arc id="140398678027744" source="ent_task_Cancel_Subsequent_Invoice" target="task_Cancel_Subsequent_Invoice"/>
+      <arc id="140398678030816" source="task_Change_Currency" target="exi_task_Change_Currency"/>
+      <arc id="140398678029280" source="task_Block_Purchase_Order_Item" target="exi_task_Block_Purchase_Order_Item"/>
+      <arc id="140398678148064" source="ent_task_Delete_Purchase_Order_Item" target="task_Delete_Purchase_Order_Item"/>
+      <arc id="140398678149600" source="task_Remove_Payment_Block" target="exi_task_Remove_Payment_Block"/>
+      <arc id="140398677964272" source="task_Reactivate_Purchase_Order_Item" target="exi_task_Reactivate_Purchase_Order_Item"/>
+      <arc id="140398678023664" source="ent_task_Clear_Invoice" target="task_Clear_Invoice"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
