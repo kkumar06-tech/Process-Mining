@@ -1,0 +1,1054 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="AlphaMiner_Net" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>AlphaMiner_Net</text>
+    </name>
+    <page id="n0">
+      <place id="p78">
+        <name>
+          <text>p78</text>
+        </name>
+      </place>
+      <place id="p70">
+        <name>
+          <text>p70</text>
+        </name>
+      </place>
+      <place id="p38">
+        <name>
+          <text>p38</text>
+        </name>
+      </place>
+      <place id="p26">
+        <name>
+          <text>p26</text>
+        </name>
+      </place>
+      <place id="p62">
+        <name>
+          <text>p62</text>
+        </name>
+      </place>
+      <place id="p47">
+        <name>
+          <text>p47</text>
+        </name>
+      </place>
+      <place id="p41">
+        <name>
+          <text>p41</text>
+        </name>
+      </place>
+      <place id="p80">
+        <name>
+          <text>p80</text>
+        </name>
+      </place>
+      <place id="p59">
+        <name>
+          <text>p59</text>
+        </name>
+      </place>
+      <place id="p19">
+        <name>
+          <text>p19</text>
+        </name>
+      </place>
+      <place id="p29">
+        <name>
+          <text>p29</text>
+        </name>
+      </place>
+      <place id="p83">
+        <name>
+          <text>p83</text>
+        </name>
+      </place>
+      <place id="p56">
+        <name>
+          <text>p56</text>
+        </name>
+      </place>
+      <place id="p75">
+        <name>
+          <text>p75</text>
+        </name>
+      </place>
+      <place id="p74">
+        <name>
+          <text>p74</text>
+        </name>
+      </place>
+      <place id="p11">
+        <name>
+          <text>p11</text>
+        </name>
+      </place>
+      <place id="p22">
+        <name>
+          <text>p22</text>
+        </name>
+      </place>
+      <place id="p50">
+        <name>
+          <text>p50</text>
+        </name>
+      </place>
+      <place id="p25">
+        <name>
+          <text>p25</text>
+        </name>
+      </place>
+      <place id="p49">
+        <name>
+          <text>p49</text>
+        </name>
+      </place>
+      <place id="p3">
+        <name>
+          <text>p3</text>
+        </name>
+      </place>
+      <place id="p2">
+        <name>
+          <text>p2</text>
+        </name>
+      </place>
+      <place id="p39">
+        <name>
+          <text>p39</text>
+        </name>
+      </place>
+      <place id="p45">
+        <name>
+          <text>p45</text>
+        </name>
+      </place>
+      <place id="p1">
+        <name>
+          <text>p1</text>
+        </name>
+      </place>
+      <place id="p53">
+        <name>
+          <text>p53</text>
+        </name>
+      </place>
+      <place id="p57">
+        <name>
+          <text>p57</text>
+        </name>
+      </place>
+      <place id="p40">
+        <name>
+          <text>p40</text>
+        </name>
+      </place>
+      <place id="p6">
+        <name>
+          <text>p6</text>
+        </name>
+      </place>
+      <place id="p73">
+        <name>
+          <text>p73</text>
+        </name>
+      </place>
+      <place id="p44">
+        <name>
+          <text>p44</text>
+        </name>
+      </place>
+      <place id="p24">
+        <name>
+          <text>p24</text>
+        </name>
+      </place>
+      <place id="p72">
+        <name>
+          <text>p72</text>
+        </name>
+      </place>
+      <place id="o">
+        <name>
+          <text>o</text>
+        </name>
+      </place>
+      <place id="p43">
+        <name>
+          <text>p43</text>
+        </name>
+      </place>
+      <place id="p14">
+        <name>
+          <text>p14</text>
+        </name>
+      </place>
+      <place id="p61">
+        <name>
+          <text>p61</text>
+        </name>
+      </place>
+      <place id="p71">
+        <name>
+          <text>p71</text>
+        </name>
+      </place>
+      <place id="p69">
+        <name>
+          <text>p69</text>
+        </name>
+      </place>
+      <place id="p27">
+        <name>
+          <text>p27</text>
+        </name>
+      </place>
+      <place id="p77">
+        <name>
+          <text>p77</text>
+        </name>
+      </place>
+      <place id="p8">
+        <name>
+          <text>p8</text>
+        </name>
+      </place>
+      <place id="p34">
+        <name>
+          <text>p34</text>
+        </name>
+      </place>
+      <place id="p58">
+        <name>
+          <text>p58</text>
+        </name>
+      </place>
+      <place id="p20">
+        <name>
+          <text>p20</text>
+        </name>
+      </place>
+      <place id="p10">
+        <name>
+          <text>p10</text>
+        </name>
+      </place>
+      <place id="p9">
+        <name>
+          <text>p9</text>
+        </name>
+      </place>
+      <place id="p16">
+        <name>
+          <text>p16</text>
+        </name>
+      </place>
+      <place id="p23">
+        <name>
+          <text>p23</text>
+        </name>
+      </place>
+      <place id="p33">
+        <name>
+          <text>p33</text>
+        </name>
+      </place>
+      <place id="p52">
+        <name>
+          <text>p52</text>
+        </name>
+      </place>
+      <place id="p32">
+        <name>
+          <text>p32</text>
+        </name>
+      </place>
+      <place id="p63">
+        <name>
+          <text>p63</text>
+        </name>
+      </place>
+      <place id="i">
+        <name>
+          <text>i</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p13">
+        <name>
+          <text>p13</text>
+        </name>
+      </place>
+      <place id="p36">
+        <name>
+          <text>p36</text>
+        </name>
+      </place>
+      <place id="p21">
+        <name>
+          <text>p21</text>
+        </name>
+      </place>
+      <place id="p54">
+        <name>
+          <text>p54</text>
+        </name>
+      </place>
+      <place id="p60">
+        <name>
+          <text>p60</text>
+        </name>
+      </place>
+      <place id="p82">
+        <name>
+          <text>p82</text>
+        </name>
+      </place>
+      <place id="p55">
+        <name>
+          <text>p55</text>
+        </name>
+      </place>
+      <place id="p67">
+        <name>
+          <text>p67</text>
+        </name>
+      </place>
+      <place id="p4">
+        <name>
+          <text>p4</text>
+        </name>
+      </place>
+      <place id="p37">
+        <name>
+          <text>p37</text>
+        </name>
+      </place>
+      <place id="p5">
+        <name>
+          <text>p5</text>
+        </name>
+      </place>
+      <place id="p30">
+        <name>
+          <text>p30</text>
+        </name>
+      </place>
+      <place id="p68">
+        <name>
+          <text>p68</text>
+        </name>
+      </place>
+      <place id="p81">
+        <name>
+          <text>p81</text>
+        </name>
+      </place>
+      <place id="p31">
+        <name>
+          <text>p31</text>
+        </name>
+      </place>
+      <place id="p28">
+        <name>
+          <text>p28</text>
+        </name>
+      </place>
+      <place id="p42">
+        <name>
+          <text>p42</text>
+        </name>
+      </place>
+      <place id="p35">
+        <name>
+          <text>p35</text>
+        </name>
+      </place>
+      <place id="p12">
+        <name>
+          <text>p12</text>
+        </name>
+      </place>
+      <place id="p66">
+        <name>
+          <text>p66</text>
+        </name>
+      </place>
+      <place id="p51">
+        <name>
+          <text>p51</text>
+        </name>
+      </place>
+      <place id="p15">
+        <name>
+          <text>p15</text>
+        </name>
+      </place>
+      <place id="p46">
+        <name>
+          <text>p46</text>
+        </name>
+      </place>
+      <place id="p79">
+        <name>
+          <text>p79</text>
+        </name>
+      </place>
+      <place id="p18">
+        <name>
+          <text>p18</text>
+        </name>
+      </place>
+      <place id="p64">
+        <name>
+          <text>p64</text>
+        </name>
+      </place>
+      <place id="p17">
+        <name>
+          <text>p17</text>
+        </name>
+      </place>
+      <place id="p76">
+        <name>
+          <text>p76</text>
+        </name>
+      </place>
+      <place id="p48">
+        <name>
+          <text>p48</text>
+        </name>
+      </place>
+      <place id="p65">
+        <name>
+          <text>p65</text>
+        </name>
+      </place>
+      <place id="p7">
+        <name>
+          <text>p7</text>
+        </name>
+      </place>
+      <transition id="Change Delivery Indicator">
+        <name>
+          <text>Change Delivery Indicator</text>
+        </name>
+      </transition>
+      <transition id="Reactivate Purchase Order Item">
+        <name>
+          <text>Reactivate Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Set Payment Block">
+        <name>
+          <text>Set Payment Block</text>
+        </name>
+      </transition>
+      <transition id="SRM: Complete">
+        <name>
+          <text>SRM: Complete</text>
+        </name>
+      </transition>
+      <transition id="Change Storage Location">
+        <name>
+          <text>Change Storage Location</text>
+        </name>
+      </transition>
+      <transition id="Record Subsequent Invoice">
+        <name>
+          <text>Record Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="SRM: Deleted">
+        <name>
+          <text>SRM: Deleted</text>
+        </name>
+      </transition>
+      <transition id="Change Approval for Purchase Order">
+        <name>
+          <text>Change Approval for Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="Change Currency">
+        <name>
+          <text>Change Currency</text>
+        </name>
+      </transition>
+      <transition id="Change payment term">
+        <name>
+          <text>Change payment term</text>
+        </name>
+      </transition>
+      <transition id="Block Purchase Order Item">
+        <name>
+          <text>Block Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="SRM: Document Completed">
+        <name>
+          <text>SRM: Document Completed</text>
+        </name>
+      </transition>
+      <transition id="SRM: Change was Transmitted">
+        <name>
+          <text>SRM: Change was Transmitted</text>
+        </name>
+      </transition>
+      <transition id="Change Quantity">
+        <name>
+          <text>Change Quantity</text>
+        </name>
+      </transition>
+      <transition id="Release Purchase Order">
+        <name>
+          <text>Release Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="Update Order Confirmation">
+        <name>
+          <text>Update Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="Remove Payment Block">
+        <name>
+          <text>Remove Payment Block</text>
+        </name>
+      </transition>
+      <transition id="Change Price">
+        <name>
+          <text>Change Price</text>
+        </name>
+      </transition>
+      <transition id="Record Service Entry Sheet">
+        <name>
+          <text>Record Service Entry Sheet</text>
+        </name>
+      </transition>
+      <transition id="SRM: Transfer Failed (E.Sys.)">
+        <name>
+          <text>SRM: Transfer Failed (E.Sys.)</text>
+        </name>
+      </transition>
+      <transition id="SRM: Created">
+        <name>
+          <text>SRM: Created</text>
+        </name>
+      </transition>
+      <transition id="SRM: Held">
+        <name>
+          <text>SRM: Held</text>
+        </name>
+      </transition>
+      <transition id="Record Invoice Receipt">
+        <name>
+          <text>Record Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="Cancel Subsequent Invoice">
+        <name>
+          <text>Cancel Subsequent Invoice</text>
+        </name>
+      </transition>
+      <transition id="Vendor creates debit memo">
+        <name>
+          <text>Vendor creates debit memo</text>
+        </name>
+      </transition>
+      <transition id="Cancel Goods Receipt">
+        <name>
+          <text>Cancel Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="SRM: Incomplete">
+        <name>
+          <text>SRM: Incomplete</text>
+        </name>
+      </transition>
+      <transition id="SRM: Awaiting Approval">
+        <name>
+          <text>SRM: Awaiting Approval</text>
+        </name>
+      </transition>
+      <transition id="SRM: Ordered">
+        <name>
+          <text>SRM: Ordered</text>
+        </name>
+      </transition>
+      <transition id="Vendor creates invoice">
+        <name>
+          <text>Vendor creates invoice</text>
+        </name>
+      </transition>
+      <transition id="Delete Purchase Order Item">
+        <name>
+          <text>Delete Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Cancel Invoice Receipt">
+        <name>
+          <text>Cancel Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="Change Final Invoice Indicator">
+        <name>
+          <text>Change Final Invoice Indicator</text>
+        </name>
+      </transition>
+      <transition id="Release Purchase Requisition">
+        <name>
+          <text>Release Purchase Requisition</text>
+        </name>
+      </transition>
+      <transition id="SRM: In Transfer to Execution Syst.">
+        <name>
+          <text>SRM: In Transfer to Execution Syst.</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Requisition Item">
+        <name>
+          <text>Create Purchase Requisition Item</text>
+        </name>
+      </transition>
+      <transition id="Clear Invoice">
+        <name>
+          <text>Clear Invoice</text>
+        </name>
+      </transition>
+      <transition id="Receive Order Confirmation">
+        <name>
+          <text>Receive Order Confirmation</text>
+        </name>
+      </transition>
+      <transition id="Change Rejection Indicator">
+        <name>
+          <text>Change Rejection Indicator</text>
+        </name>
+      </transition>
+      <transition id="SRM: Transaction Completed">
+        <name>
+          <text>SRM: Transaction Completed</text>
+        </name>
+      </transition>
+      <transition id="Record Goods Receipt">
+        <name>
+          <text>Record Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Order Item">
+        <name>
+          <text>Create Purchase Order Item</text>
+        </name>
+      </transition>
+      <arc id="139989898213376" source="p16" target="SRM: Complete"/>
+      <arc id="139989898328064" source="Update Order Confirmation" target="p46"/>
+      <arc id="139989898377216" source="Create Purchase Order Item" target="p72"/>
+      <arc id="139989898317840" source="p26" target="Vendor creates invoice"/>
+      <arc id="139989898366992" source="Change Approval for Purchase Order" target="p57"/>
+      <arc id="139989898301456" source="p80" target="Block Purchase Order Item"/>
+      <arc id="139989898211360" source="p13" target="Vendor creates debit memo"/>
+      <arc id="139989898326048" source="p43" target="Create Purchase Requisition Item"/>
+      <arc id="139989898375200" source="Record Subsequent Invoice" target="p70"/>
+      <arc id="139989898315824" source="p24" target="SRM: Complete"/>
+      <arc id="139989898364976" source="p53" target="SRM: Awaiting Approval"/>
+      <arc id="139989898299440" source="SRM: Transfer Failed (E.Sys.)" target="p78"/>
+      <arc id="139989898022976" source="Change Final Invoice Indicator" target="p4"/>
+      <arc id="139989898209344" source="p10" target="Cancel Goods Receipt"/>
+      <arc id="139989898324032" source="Create Purchase Requisition Item" target="p40"/>
+      <arc id="139989898373184" source="Change Delivery Indicator" target="p67"/>
+      <arc id="139989898307648" source="SRM: Deleted" target="o"/>
+      <arc id="139989898231888" source="p1" target="SRM: Ordered"/>
+      <arc id="139989899925584" source="p3" target="Block Purchase Order Item"/>
+      <arc id="139989898313808" source="p20" target="Block Purchase Order Item"/>
+      <arc id="139989898362960" source="SRM: Document Completed" target="p50"/>
+      <arc id="139989898297424" source="Cancel Goods Receipt" target="p75"/>
+      <arc id="139989898207328" source="p7" target="Record Goods Receipt"/>
+      <arc id="139989898322016" source="p35" target="Change Delivery Indicator"/>
+      <arc id="139989898371168" source="p63" target="SRM: Complete"/>
+      <arc id="139989898305632" source="SRM: Change was Transmitted" target="o"/>
+      <arc id="139989898320000" source="Set Payment Block" target="p31"/>
+      <arc id="139989898369152" source="p60" target="SRM: Complete"/>
+      <arc id="139989898303616" source="Change Storage Location" target="p83"/>
+      <arc id="139989900867728" source="SRM: Document Completed" target="p5"/>
+      <arc id="139989898213520" source="Vendor creates debit memo" target="p17"/>
+      <arc id="139989898328208" source="Block Purchase Order Item" target="p46"/>
+      <arc id="139989898377360" source="p72" target="SRM: Complete"/>
+      <arc id="139989898317984" source="Record Goods Receipt" target="p27"/>
+      <arc id="139989898367136" source="Change Delivery Indicator" target="p57"/>
+      <arc id="139989898301600" source="p80" target="Set Payment Block"/>
+      <arc id="139989898211504" source="SRM: Transaction Completed" target="p14"/>
+      <arc id="139989898326192" source="p43" target="Reactivate Purchase Order Item"/>
+      <arc id="139989898375344" source="SRM: Change was Transmitted" target="p70"/>
+      <arc id="139989898315968" source="p24" target="Block Purchase Order Item"/>
+      <arc id="139989898365120" source="Change Storage Location" target="p54"/>
+      <arc id="139989898299584" source="SRM: Deleted" target="p78"/>
+      <arc id="139989898209488" source="Block Purchase Order Item" target="p11"/>
+      <arc id="139989898324176" source="SRM: Document Completed" target="p40"/>
+      <arc id="139989898373328" source="SRM: Change was Transmitted" target="p67"/>
+      <arc id="139989898307792" source="Remove Payment Block" target="o"/>
+      <arc id="139989898313952" source="p20" target="Cancel Subsequent Invoice"/>
+      <arc id="139989898363104" source="Vendor creates debit memo" target="p50"/>
+      <arc id="139989898297568" source="SRM: Held" target="p75"/>
+      <arc id="139989898207472" source="SRM: Document Completed" target="p8"/>
+      <arc id="139989898322160" source="Record Service Entry Sheet" target="p36"/>
+      <arc id="139989898371312" source="Vendor creates invoice" target="p64"/>
+      <arc id="139989898305776" source="Change Final Invoice Indicator" target="o"/>
+      <arc id="139989898320144" source="p31" target="Cancel Invoice Receipt"/>
+      <arc id="139989898369296" source="SRM: Created" target="p61"/>
+      <arc id="139989898303760" source="p83" target="Delete Purchase Order Item"/>
+      <arc id="139989898213664" source="SRM: Change was Transmitted" target="p17"/>
+      <arc id="139989898328352" source="Change Currency" target="p46"/>
+      <arc id="139989898377504" source="p72" target="Change Quantity"/>
+      <arc id="139989898318128" source="p27" target="Release Purchase Order"/>
+      <arc id="139989898367280" source="p57" target="Block Purchase Order Item"/>
+      <arc id="139989898301744" source="Change Delivery Indicator" target="p81"/>
+      <arc id="139989898211648" source="Receive Order Confirmation" target="p14"/>
+      <arc id="139989898326336" source="p43" target="SRM: Created"/>
+      <arc id="139989898375488" source="Change Final Invoice Indicator" target="p70"/>
+      <arc id="139989898365264" source="p54" target="Release Purchase Order"/>
+      <arc id="139989898316112" source="p24" target="Delete Purchase Order Item"/>
+      <arc id="139989898299728" source="p78" target="Vendor creates invoice"/>
+      <arc id="139989898209632" source="Record Invoice Receipt" target="p11"/>
+      <arc id="139989898324320" source="Release Purchase Requisition" target="p40"/>
+      <arc id="139989898373472" source="p67" target="SRM: Created"/>
+      <arc id="139989898307936" source="Cancel Invoice Receipt" target="o"/>
+      <arc id="139989898314096" source="Change Delivery Indicator" target="p21"/>
+      <arc id="139989898363248" source="SRM: Deleted" target="p50"/>
+      <arc id="139989898297712" source="Create Purchase Order Item" target="p75"/>
+      <arc id="139989898207616" source="Reactivate Purchase Order Item" target="p8"/>
+      <arc id="139989898322304" source="SRM: Awaiting Approval" target="p36"/>
+      <arc id="139989898371456" source="p64" target="Create Purchase Requisition Item"/>
+      <arc id="139989898305920" source="Change Delivery Indicator" target="o"/>
+      <arc id="139989898094992" source="Change Final Invoice Indicator" target="p5"/>
+      <arc id="139989898320288" source="Delete Purchase Order Item" target="p32"/>
+      <arc id="139989898369440" source="Change Final Invoice Indicator" target="p61"/>
+      <arc id="139989898303904" source="i" target="SRM: Created"/>
+      <arc id="139989898213808" source="SRM: Deleted" target="p17"/>
+      <arc id="139989898328496" source="SRM: Deleted" target="p46"/>
+      <arc id="139989898377648" source="Release Purchase Order" target="p73"/>
+      <arc id="139989898318272" source="p27" target="SRM: Complete"/>
+      <arc id="139989898367424" source="SRM: Created" target="p58"/>
+      <arc id="139989898301888" source="SRM: Deleted" target="p81"/>
+      <arc id="139989898211792" source="SRM: Deleted" target="p14"/>
+      <arc id="139989898326480" source="SRM: In Transfer to Execution Syst." target="p44"/>
+      <arc id="139989898375632" source="Change Currency" target="p70"/>
+      <arc id="139989898316256" source="Change Price" target="p25"/>
+      <arc id="139989898365408" source="p54" target="Block Purchase Order Item"/>
+      <arc id="139989898299872" source="Change Delivery Indicator" target="p79"/>
+      <arc id="139989898209776" source="Change Currency" target="p11"/>
+      <arc id="139989898324464" source="p40" target="Create Purchase Order Item"/>
+      <arc id="139989898373616" source="Change payment term" target="p68"/>
+      <arc id="139989898308080" source="Receive Order Confirmation" target="o"/>
+      <arc id="139989898314240" source="Record Service Entry Sheet" target="p21"/>
+      <arc id="139989898363392" source="p50" target="SRM: Created"/>
+      <arc id="139989898297856" source="p75" target="SRM: Complete"/>
+      <arc id="139989898207760" source="SRM: Change was Transmitted" target="p8"/>
+      <arc id="139989898322448" source="p36" target="SRM: Ordered"/>
+      <arc id="139989898371600" source="p64" target="SRM: Created"/>
+      <arc id="139989898306064" source="Change Quantity" target="o"/>
+      <arc id="139989898205744" source="Cancel Goods Receipt" target="p6"/>
+      <arc id="139989898320432" source="Create Purchase Order Item" target="p32"/>
+      <arc id="139989898369584" source="SRM: Held" target="p61"/>
+      <arc id="139989898304048" source="i" target="Vendor creates debit memo"/>
+      <arc id="139989898213952" source="p17" target="SRM: Created"/>
+      <arc id="139989898328640" source="p46" target="Delete Purchase Order Item"/>
+      <arc id="139989898377792" source="SRM: Document Completed" target="p73"/>
+      <arc id="139989898367568" source="Change Final Invoice Indicator" target="p58"/>
+      <arc id="139989898318416" source="p27" target="Block Purchase Order Item"/>
+      <arc id="139989898302032" source="p81" target="SRM: Created"/>
+      <arc id="139989898056288" source="p2" target="SRM: Transfer Failed (E.Sys.)"/>
+      <arc id="139989898211936" source="Create Purchase Order Item" target="p14"/>
+      <arc id="139989898326624" source="SRM: Document Completed" target="p44"/>
+      <arc id="139989898375776" source="SRM: Deleted" target="p70"/>
+      <arc id="139989898316400" source="p25" target="Change Final Invoice Indicator"/>
+      <arc id="139989898365552" source="Cancel Goods Receipt" target="p55"/>
+      <arc id="139989898300016" source="p79" target="Change Final Invoice Indicator"/>
+      <arc id="139989898209920" source="p11" target="Delete Purchase Order Item"/>
+      <arc id="139989898324608" source="SRM: In Transfer to Execution Syst." target="p41"/>
+      <arc id="139989898373760" source="Reactivate Purchase Order Item" target="p68"/>
+      <arc id="139989898308224" source="Change Approval for Purchase Order" target="o"/>
+      <arc id="139989898314384" source="Set Payment Block" target="p21"/>
+      <arc id="139989898363536" source="Change Price" target="p51"/>
+      <arc id="139989898298000" source="Record Goods Receipt" target="p76"/>
+      <arc id="139989898207904" source="Change Final Invoice Indicator" target="p8"/>
+      <arc id="139989898322592" source="Create Purchase Requisition Item" target="p37"/>
+      <arc id="139989898371744" source="p64" target="Set Payment Block"/>
+      <arc id="139989898306208" source="Record Invoice Receipt" target="o"/>
+      <arc id="139989898205888" source="Create Purchase Order Item" target="p6"/>
+      <arc id="139989898320576" source="p32" target="SRM: Transaction Completed"/>
+      <arc id="139989898369728" source="SRM: Deleted" target="p61"/>
+      <arc id="139989898304192" source="i" target="Create Purchase Order Item"/>
+      <arc id="139989898214096" source="SRM: Incomplete" target="p18"/>
+      <arc id="139989898328784" source="SRM: Created" target="p47"/>
+      <arc id="139989898377936" source="Reactivate Purchase Order Item" target="p73"/>
+      <arc id="139989898318560" source="Clear Invoice" target="p28"/>
+      <arc id="139989898367712" source="SRM: Held" target="p58"/>
+      <arc id="139989898302176" source="p81" target="Change Final Invoice Indicator"/>
+      <arc id="139989898212080" source="p14" target="Change Delivery Indicator"/>
+      <arc id="139989898326768" source="Receive Order Confirmation" target="p44"/>
+      <arc id="139989898375920" source="p70" target="Record Goods Receipt"/>
+      <arc id="139989898316544" source="p25" target="SRM: Transaction Completed"/>
+      <arc id="139989898365696" source="p55" target="Release Purchase Order"/>
+      <arc id="139989898300160" source="p79" target="Release Purchase Order"/>
+      <arc id="139989898210064" source="Record Service Entry Sheet" target="p12"/>
+      <arc id="139989898324752" source="Cancel Goods Receipt" target="p41"/>
+      <arc id="139989898373904" source="Record Subsequent Invoice" target="p68"/>
+      <arc id="139989898308368" source="Change Price" target="o"/>
+      <arc id="139989898314528" source="p21" target="Cancel Subsequent Invoice"/>
+      <arc id="139989898363680" source="SRM: Document Completed" target="p51"/>
+      <arc id="139989898298144" source="Block Purchase Order Item" target="p76"/>
+      <arc id="139989898208048" source="SRM: Deleted" target="p8"/>
+      <arc id="139989898322736" source="p37" target="Create Purchase Order Item"/>
+      <arc id="139989898371888" source="Remove Payment Block" target="p65"/>
+      <arc id="139989898306352" source="Cancel Subsequent Invoice" target="o"/>
+      <arc id="139989898206032" source="Block Purchase Order Item" target="p6"/>
+      <arc id="139989898320720" source="Change Approval for Purchase Order" target="p33"/>
+      <arc id="139989898369872" source="p61" target="SRM: Complete"/>
+      <arc id="139989898304336" source="i" target="Change Approval for Purchase Order"/>
+      <arc id="139989898214240" source="p18" target="SRM: Held"/>
+      <arc id="139989898328928" source="SRM: Awaiting Approval" target="p47"/>
+      <arc id="139989898378080" source="Update Order Confirmation" target="p73"/>
+      <arc id="139989898056560" source="Change Delivery Indicator" target="p3"/>
+      <arc id="139989898318704" source="SRM: Awaiting Approval" target="p28"/>
+      <arc id="139989898367856" source="SRM: Change was Transmitted" target="p58"/>
+      <arc id="139989898302320" source="SRM: Change was Transmitted" target="p82"/>
+      <arc id="139989898212224" source="Cancel Goods Receipt" target="p15"/>
+      <arc id="139989898326912" source="Reactivate Purchase Order Item" target="p44"/>
+      <arc id="139989898376064" source="Create Purchase Order Item" target="p71"/>
+      <arc id="139989898316688" source="p25" target="SRM: Created"/>
+      <arc id="139989898365840" source="p55" target="SRM: Ordered"/>
+      <arc id="139989898300304" source="p79" target="SRM: Created"/>
+      <arc id="139989898210208" source="Change Quantity" target="p12"/>
+      <arc id="139989898324896" source="SRM: Held" target="p41"/>
+      <arc id="139989898374048" source="Create Purchase Order Item" target="p68"/>
+      <arc id="139989898308512" source="Change Currency" target="o"/>
+      <arc id="139989898314672" source="SRM: In Transfer to Execution Syst." target="p22"/>
+      <arc id="139989898363824" source="SRM: Change was Transmitted" target="p51"/>
+      <arc id="139989898298288" source="p76" target="Delete Purchase Order Item"/>
+      <arc id="139989898208192" source="p8" target="Record Invoice Receipt"/>
+      <arc id="139989898322880" source="p37" target="Release Purchase Requisition"/>
+      <arc id="139989898372032" source="Reactivate Purchase Order Item" target="p65"/>
+      <arc id="139989898306496" source="Change Storage Location" target="o"/>
+      <arc id="139989898206176" source="Update Order Confirmation" target="p6"/>
+      <arc id="139989898320864" source="p33" target="Reactivate Purchase Order Item"/>
+      <arc id="139989898370016" source="SRM: Deleted" target="p62"/>
+      <arc id="139989898304480" source="i" target="Vendor creates invoice"/>
+      <arc id="139989898214384" source="Delete Purchase Order Item" target="p19"/>
+      <arc id="139989898329072" source="p47" target="SRM: Ordered"/>
+      <arc id="139989898378224" source="Change Final Invoice Indicator" target="p73"/>
+      <arc id="139989898318848" source="p28" target="SRM: Ordered"/>
+      <arc id="139989898368000" source="p58" target="SRM: Complete"/>
+      <arc id="139989898302464" source="SRM: Deleted" target="p82"/>
+      <arc id="139989898212368" source="Block Purchase Order Item" target="p15"/>
+      <arc id="139989898327056" source="p44" target="Cancel Goods Receipt"/>
+      <arc id="139989898376208" source="p71" target="SRM: Transaction Completed"/>
+      <arc id="139989898316832" source="p25" target="SRM: Complete"/>
+      <arc id="139989898365984" source="p55" target="Block Purchase Order Item"/>
+      <arc id="139989898300448" source="p79" target="Record Subsequent Invoice"/>
+      <arc id="139989898210352" source="Set Payment Block" target="p12"/>
+      <arc id="139989898325040" source="p41" target="SRM: Complete"/>
+      <arc id="139989898374192" source="Change Final Invoice Indicator" target="p68"/>
+      <arc id="139989898308656" source="Record Service Entry Sheet" target="o"/>
+      <arc id="139989898314816" source="Reactivate Purchase Order Item" target="p22"/>
+      <arc id="139989898363968" source="p51" target="SRM: Created"/>
+      <arc id="139989898298432" source="Create Purchase Order Item" target="p77"/>
+      <arc id="139989898208336" source="Change payment term" target="p9"/>
+      <arc id="139989898095696" source="Clear Invoice" target="p5"/>
+      <arc id="139989898323024" source="Change Final Invoice Indicator" target="p38"/>
+      <arc id="139989898372176" source="Create Purchase Order Item" target="p65"/>
+      <arc id="139989898306640" source="SRM: In Transfer to Execution Syst." target="o"/>
+      <arc id="139989899418736" source="p2" target="Cancel Goods Receipt"/>
+      <arc id="139989900508272" source="SRM: Change was Transmitted" target="p4"/>
+      <arc id="139989898206320" source="SRM: Deleted" target="p6"/>
+      <arc id="139989898321008" source="p33" target="Cancel Invoice Receipt"/>
+      <arc id="139989898370160" source="Create Purchase Order Item" target="p62"/>
+      <arc id="139989898304624" source="i" target="Create Purchase Requisition Item"/>
+      <arc id="139989898214528" source="p19" target="SRM: Transaction Completed"/>
+      <arc id="139989898329216" source="Cancel Goods Receipt" target="p48"/>
+      <arc id="139989898378368" source="SRM: Deleted" target="p73"/>
+      <arc id="139989898318992" source="Record Goods Receipt" target="p29"/>
+      <arc id="139989898368144" source="Vendor creates debit memo" target="p59"/>
+      <arc id="139989898302608" source="p82" target="SRM: Complete"/>
+      <arc id="139989898212512" source="Receive Order Confirmation" target="p15"/>
+      <arc id="139989898327200" source="Change Price" target="p45"/>
+      <arc id="139989898376352" source="p71" target="Cancel Goods Receipt"/>
+      <arc id="139989898316976" source="p25" target="Block Purchase Order Item"/>
+      <arc id="139989898366128" source="p55" target="SRM: Complete"/>
+      <arc id="139989898300592" source="p79" target="Block Purchase Order Item"/>
+      <arc id="139989898210496" source="p12" target="Cancel Subsequent Invoice"/>
+      <arc id="139989898325184" source="SRM: Created" target="p42"/>
+      <arc id="139989898374336" source="p68" target="Record Goods Receipt"/>
+      <arc id="139989898308800" source="SRM: Transaction Completed" target="o"/>
+      <arc id="139989899599056" source="SRM: In Transfer to Execution Syst." target="p2"/>
+      <arc id="139989898314960" source="p22" target="Remove Payment Block"/>
+      <arc id="139989898364112" source="Block Purchase Order Item" target="p52"/>
+      <arc id="139989898298576" source="Reactivate Purchase Order Item" target="p77"/>
+      <arc id="139989898208480" source="Reactivate Purchase Order Item" target="p9"/>
+      <arc id="139989898323168" source="Reactivate Purchase Order Item" target="p38"/>
+      <arc id="139989898372320" source="p65" target="Receive Order Confirmation"/>
+      <arc id="139989898306784" source="Vendor creates invoice" target="o"/>
+      <arc id="139989898206464" source="p6" target="Delete Purchase Order Item"/>
+      <arc id="139989898321152" source="p33" target="Change Storage Location"/>
+      <arc id="139989898370304" source="p62" target="SRM: Complete"/>
+      <arc id="139989898304768" source="i" target="Release Purchase Order"/>
+      <arc id="139989898214672" source="p19" target="Change Rejection Indicator"/>
+      <arc id="139989898329360" source="SRM: Awaiting Approval" target="p48"/>
+      <arc id="139989898378512" source="p73" target="Clear Invoice"/>
+      <arc id="139989898319136" source="SRM: Held" target="p29"/>
+      <arc id="139989898368288" source="Change Approval for Purchase Order" target="p59"/>
+      <arc id="139989898302752" source="p82" target="Record Service Entry Sheet"/>
+      <arc id="139989898212656" source="Change Currency" target="p15"/>
+      <arc id="139989897944368" source="Record Invoice Receipt" target="p1"/>
+      <arc id="139989898327344" source="Change Final Invoice Indicator" target="p45"/>
+      <arc id="139989898376496" source="p71" target="Change payment term"/>
+      <arc id="139989898317120" source="SRM: Document Completed" target="p26"/>
+      <arc id="139989898366272" source="Change Final Invoice Indicator" target="p56"/>
+      <arc id="139989898300736" source="Record Invoice Receipt" target="p80"/>
+      <arc id="139989899928912" source="Create Purchase Order Item" target="p3"/>
+      <arc id="139989898210640" source="SRM: Change was Transmitted" target="p13"/>
+      <arc id="139989898325328" source="p42" target="SRM: Ordered"/>
+      <arc id="139989898374480" source="Change Currency" target="p69"/>
+      <arc id="139989898308944" source="Change payment term" target="o"/>
+      <arc id="139989898315104" source="SRM: Ordered" target="p23"/>
+      <arc id="139989898364256" source="Receive Order Confirmation" target="p52"/>
+      <arc id="139989898298720" source="SRM: Deleted" target="p77"/>
+      <arc id="139989898208624" source="Create Purchase Order Item" target="p9"/>
+      <arc id="139989898323312" source="Create Purchase Order Item" target="p38"/>
+      <arc id="139989898372464" source="Change payment term" target="p66"/>
+      <arc id="139989898306928" source="Release Purchase Order" target="o"/>
+      <arc id="139989899132304" source="SRM: Awaiting Approval" target="p1"/>
+      <arc id="139989898206608" source="SRM: In Transfer to Execution Syst." target="p7"/>
+      <arc id="139989898321296" source="Set Payment Block" target="p34"/>
+      <arc id="139989898370448" source="p62" target="Change Delivery Indicator"/>
+      <arc id="139989898304912" source="i" target="Change Currency"/>
+      <arc id="139989898214816" source="Change Delivery Indicator" target="p20"/>
+      <arc id="139989898329504" source="p48" target="SRM: Ordered"/>
+      <arc id="139989898378656" source="SRM: Document Completed" target="p74"/>
+      <arc id="139989898319280" source="p29" target="SRM: Complete"/>
+      <arc id="139989898368432" source="Change Rejection Indicator" target="p59"/>
+      <arc id="139989898302896" source="Cancel Invoice Receipt" target="p83"/>
+      <arc id="139989898212800" source="SRM: Deleted" target="p15"/>
+      <arc id="139989898327488" source="SRM: Held" target="p45"/>
+      <arc id="139989898376640" source="p71" target="Update Order Confirmation"/>
+      <arc id="139989898276304" source="Cancel Goods Receipt" target="p4"/>
+      <arc id="139989898317264" source="SRM: Transfer Failed (E.Sys.)" target="p26"/>
+      <arc id="139989898366416" source="Release Purchase Order" target="p56"/>
+      <arc id="139989898300880" source="p80" target="Release Purchase Order"/>
+      <arc id="139989898210784" source="Update Order Confirmation" target="p13"/>
+      <arc id="139989898325472" source="p42" target="SRM: Incomplete"/>
+      <arc id="139989898374624" source="SRM: Deleted" target="p69"/>
+      <arc id="139989898309088" source="SRM: Transfer Failed (E.Sys.)" target="o"/>
+      <arc id="139989898315248" source="p23" target="Vendor creates invoice"/>
+      <arc id="139989898364400" source="Change Currency" target="p52"/>
+      <arc id="139989898298864" source="Set Payment Block" target="p77"/>
+      <arc id="139989899599360" source="p2" target="SRM: Complete"/>
+      <arc id="139989898208768" source="p9" target="Change Storage Location"/>
+      <arc id="139989898323456" source="p38" target="Record Invoice Receipt"/>
+      <arc id="139989898372608" source="Change Approval for Purchase Order" target="p66"/>
+      <arc id="139989898307072" source="Record Subsequent Invoice" target="o"/>
+      <arc id="139989898206752" source="Change payment term" target="p7"/>
+      <arc id="139989898321440" source="p34" target="Change Approval for Purchase Order"/>
+      <arc id="139989898370592" source="p62" target="Record Service Entry Sheet"/>
+      <arc id="139989898305056" source="Vendor creates debit memo" target="o"/>
+      <arc id="139989898214960" source="p20" target="Change Final Invoice Indicator"/>
+      <arc id="139989898329648" source="SRM: Awaiting Approval" target="p49"/>
+      <arc id="139989898378800" source="p74" target="SRM: Created"/>
+      <arc id="139989898319424" source="Change Currency" target="p30"/>
+      <arc id="139989898368576" source="p59" target="Reactivate Purchase Order Item"/>
+      <arc id="139989898303040" source="Update Order Confirmation" target="p83"/>
+      <arc id="139989898212944" source="p15" target="Delete Purchase Order Item"/>
+      <arc id="139989898327632" source="SRM: Created" target="p45"/>
+      <arc id="139989898376784" source="p71" target="SRM: Complete"/>
+      <arc id="139989898317408" source="SRM: Change was Transmitted" target="p26"/>
+      <arc id="139989898366560" source="SRM: Document Completed" target="p56"/>
+      <arc id="139989898301024" source="p80" target="SRM: Complete"/>
+      <arc id="139989898210928" source="Block Purchase Order Item" target="p13"/>
+      <arc id="139989898325616" source="p42" target="SRM: Complete"/>
+      <arc id="139989898374768" source="p69" target="Change Quantity"/>
+      <arc id="139989898309232" source="Create Purchase Order Item" target="o"/>
+      <arc id="139989898315392" source="p23" target="SRM: Deleted"/>
+      <arc id="139989898364544" source="SRM: Change was Transmitted" target="p52"/>
+      <arc id="139989898299008" source="p77" target="Change Price"/>
+      <arc id="139989898208912" source="Receive Order Confirmation" target="p10"/>
+      <arc id="139989898323600" source="Remove Payment Block" target="p39"/>
+      <arc id="139989898372752" source="Reactivate Purchase Order Item" target="p66"/>
+      <arc id="139989898307216" source="Update Order Confirmation" target="o"/>
+      <arc id="139989898276528" source="SRM: Held" target="p4"/>
+      <arc id="139989898284720" source="SRM: Awaiting Approval" target="p5"/>
+      <arc id="139989898206896" source="Reactivate Purchase Order Item" target="p7"/>
+      <arc id="139989898321584" source="p34" target="Cancel Subsequent Invoice"/>
+      <arc id="139989898370736" source="Change Final Invoice Indicator" target="p63"/>
+      <arc id="139989898305200" source="Reactivate Purchase Order Item" target="o"/>
+      <arc id="139989898215104" source="p20" target="Release Purchase Order"/>
+      <arc id="139989898329792" source="p49" target="SRM: In Transfer to Execution Syst."/>
+      <arc id="139989898378944" source="p74" target="SRM: Change was Transmitted"/>
+      <arc id="139989898319568" source="p30" target="Vendor creates debit memo"/>
+      <arc id="139989898368720" source="SRM: Change was Transmitted" target="p60"/>
+      <arc id="139989898303184" source="Block Purchase Order Item" target="p83"/>
+      <arc id="139989898213088" source="Record Invoice Receipt" target="p16"/>
+      <arc id="139989898327776" source="p45" target="SRM: Complete"/>
+      <arc id="139989898376928" source="p71" target="Delete Purchase Order Item"/>
+      <arc id="139989898317552" source="Change Currency" target="p26"/>
+      <arc id="139989898366704" source="Receive Order Confirmation" target="p56"/>
+      <arc id="139989898301168" source="p80" target="Record Subsequent Invoice"/>
+      <arc id="139989898211072" source="Change Approval for Purchase Order" target="p13"/>
+      <arc id="139989898325760" source="Vendor creates debit memo" target="p43"/>
+      <arc id="139989898374912" source="Reactivate Purchase Order Item" target="p70"/>
+      <arc id="139989898309376" source="Record Goods Receipt" target="o"/>
+      <arc id="139989898315536" source="Cancel Goods Receipt" target="p24"/>
+      <arc id="139989898364688" source="p52" target="Vendor creates debit memo"/>
+      <arc id="139989898299152" source="SRM: Ordered" target="p78"/>
+      <arc id="139989898209056" source="Reactivate Purchase Order Item" target="p10"/>
+      <arc id="139989898323744" source="Create Purchase Order Item" target="p39"/>
+      <arc id="139989898372896" source="p66" target="Change Storage Location"/>
+      <arc id="139989898307360" source="Delete Purchase Order Item" target="o"/>
+      <arc id="139989898207040" source="Record Subsequent Invoice" target="p7"/>
+      <arc id="139989898321728" source="SRM: In Transfer to Execution Syst." target="p35"/>
+      <arc id="139989898370880" source="Record Service Entry Sheet" target="p63"/>
+      <arc id="139989898305344" source="Set Payment Block" target="o"/>
+      <arc id="139989898022736" source="p3" target="Change Final Invoice Indicator"/>
+      <arc id="139989898284880" source="p5" target="SRM: In Transfer to Execution Syst."/>
+      <arc id="139989898215248" source="p20" target="SRM: Created"/>
+      <arc id="139989898329936" source="p49" target="SRM: Document Completed"/>
+      <arc id="139989898379088" source="Change Final Invoice Indicator" target="p75"/>
+      <arc id="139989898319712" source="p30" target="Change payment term"/>
+      <arc id="139989898368864" source="SRM: Held" target="p60"/>
+      <arc id="139989898303328" source="Change Currency" target="p83"/>
+      <arc id="139989898377072" source="SRM: Deleted" target="p72"/>
+      <arc id="139989898213232" source="SRM: Held" target="p16"/>
+      <arc id="139989898327920" source="Cancel Goods Receipt" target="p46"/>
+      <arc id="139989898317696" source="SRM: Deleted" target="p26"/>
+      <arc id="139989898366848" source="p56" target="Clear Invoice"/>
+      <arc id="139989898301312" source="p80" target="SRM: Ordered"/>
+      <arc id="139989898211216" source="Change Currency" target="p13"/>
+      <arc id="139989898325904" source="p43" target="Record Subsequent Invoice"/>
+      <arc id="139989898375056" source="Change payment term" target="p70"/>
+      <arc id="139989898309520" source="Block Purchase Order Item" target="o"/>
+      <arc id="139989898315680" source="Create Purchase Order Item" target="p24"/>
+      <arc id="139989898364832" source="SRM: Complete" target="p53"/>
+      <arc id="139989898299296" source="Change Currency" target="p78"/>
+      <arc id="139989898209200" source="Create Purchase Order Item" target="p10"/>
+      <arc id="139989898323888" source="p39" target="Update Order Confirmation"/>
+      <arc id="139989898373040" source="SRM: Document Completed" target="p67"/>
+      <arc id="139989898307504" source="Clear Invoice" target="o"/>
+      <arc id="139989898207184" source="Change Currency" target="p7"/>
+      <arc id="139989900867536" source="p4" target="SRM: Complete"/>
+      <arc id="139989898321872" source="Receive Order Confirmation" target="p35"/>
+      <arc id="139989898371024" source="SRM: Held" target="p63"/>
+      <arc id="139989898305488" source="Cancel Goods Receipt" target="o"/>
+      <arc id="139989898319856" source="Change Approval for Purchase Order" target="p31"/>
+      <arc id="139989898369008" source="Clear Invoice" target="p60"/>
+      <arc id="139989898303472" source="SRM: Deleted" target="p83"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="o">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

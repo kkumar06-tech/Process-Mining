@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+  <net id="net_67fd18e85e4c" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name><text>Expanded_Process_Model</text></name>
+    <page id="page_0">
+      <!-- PLACES (10 total) -->
+      <place id="p_1">
+        <name><text>p_entry_A</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_2">
+        <name><text>p_activity_A</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_3">
+        <name><text>p_output_A</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_4">
+        <name><text>p_exit_A</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_5">
+        <name><text>p_entry_B</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_6">
+        <name><text>p_activity_B</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_7">
+        <name><text>p_output_B</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_8">
+        <name><text>p_exit_B</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_9">
+        <name><text>start</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <place id="p_10">
+        <name><text>end</text></name>
+        <initialMarking>
+          <token>0</token>
+        </initialMarking>
+      </place>
+      <!-- TRANSITIONS (9 total) -->
+      <transition id="t_1">
+        <name><text>t_1</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="τ_1" />
+      </transition>
+      <transition id="t_2">
+        <name><text>t_2</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="A_1" />
+      </transition>
+      <transition id="t_3">
+        <name><text>t_3</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="τ_2" />
+      </transition>
+      <transition id="t_4">
+        <name><text>t_4</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="τ_3" />
+      </transition>
+      <transition id="t_5">
+        <name><text>t_5</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="B_1" />
+      </transition>
+      <transition id="t_6">
+        <name><text>t_6</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="τ_4" />
+      </transition>
+      <transition id="t_7">
+        <name><text>t_7</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="τ_5" />
+      </transition>
+      <transition id="t_8">
+        <name><text>t_8</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="τ_6" />
+      </transition>
+      <transition id="t_9">
+        <name><text>t_9</text></name>
+        <toolspecific tool="ProM" version="6.4" activity="τ_7" />
+      </transition>
+      <!-- ARCS (18 total) -->
+      <arc id="a_1" source="p_1" target="t_1">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_2" source="t_1" target="p_2">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_3" source="p_2" target="t_2">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_4" source="t_2" target="p_3">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_5" source="p_3" target="t_3">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_6" source="t_3" target="p_4">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_7" source="p_5" target="t_4">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_8" source="t_4" target="p_6">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_9" source="p_6" target="t_5">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_10" source="t_5" target="p_7">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_11" source="p_7" target="t_6">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_12" source="t_6" target="p_8">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_13" source="p_4" target="t_7">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_14" source="t_7" target="p_5">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_15" source="p_9" target="t_8">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_16" source="t_8" target="p_1">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_17" source="p_8" target="t_9">
+        <inscription><text>1</text></inscription>
+      </arc>
+      <arc id="a_18" source="t_9" target="p_10">
+        <inscription><text>1</text></inscription>
+      </arc>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="p_10"/>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

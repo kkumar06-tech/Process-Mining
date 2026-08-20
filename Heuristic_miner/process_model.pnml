@@ -1,0 +1,347 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="Heuristic_Miner_Net" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>Heuristic_Miner_Net</text>
+    </name>
+    <page id="n0">
+      <place id="p17">
+        <name>
+          <text>p17</text>
+        </name>
+      </place>
+      <place id="p19">
+        <name>
+          <text>p19</text>
+        </name>
+      </place>
+      <place id="p27">
+        <name>
+          <text>p27</text>
+        </name>
+      </place>
+      <place id="p29">
+        <name>
+          <text>p29</text>
+        </name>
+      </place>
+      <place id="p21">
+        <name>
+          <text>p21</text>
+        </name>
+      </place>
+      <place id="p7">
+        <name>
+          <text>p7</text>
+        </name>
+      </place>
+      <place id="p11">
+        <name>
+          <text>p11</text>
+        </name>
+      </place>
+      <place id="p24">
+        <name>
+          <text>p24</text>
+        </name>
+      </place>
+      <place id="p28">
+        <name>
+          <text>p28</text>
+        </name>
+      </place>
+      <place id="p4">
+        <name>
+          <text>p4</text>
+        </name>
+      </place>
+      <place id="p3">
+        <name>
+          <text>p3</text>
+        </name>
+      </place>
+      <place id="p6">
+        <name>
+          <text>p6</text>
+        </name>
+      </place>
+      <place id="p10">
+        <name>
+          <text>p10</text>
+        </name>
+      </place>
+      <place id="p23">
+        <name>
+          <text>p23</text>
+        </name>
+      </place>
+      <place id="p8">
+        <name>
+          <text>p8</text>
+        </name>
+      </place>
+      <place id="p18">
+        <name>
+          <text>p18</text>
+        </name>
+      </place>
+      <place id="p30">
+        <name>
+          <text>p30</text>
+        </name>
+      </place>
+      <place id="p12">
+        <name>
+          <text>p12</text>
+        </name>
+      </place>
+      <place id="p14">
+        <name>
+          <text>p14</text>
+        </name>
+      </place>
+      <place id="p22">
+        <name>
+          <text>p22</text>
+        </name>
+      </place>
+      <place id="p25">
+        <name>
+          <text>p25</text>
+        </name>
+      </place>
+      <place id="p31">
+        <name>
+          <text>p31</text>
+        </name>
+      </place>
+      <place id="p9">
+        <name>
+          <text>p9</text>
+        </name>
+      </place>
+      <place id="p16">
+        <name>
+          <text>p16</text>
+        </name>
+      </place>
+      <place id="p15">
+        <name>
+          <text>p15</text>
+        </name>
+      </place>
+      <place id="p1">
+        <name>
+          <text>p1</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p2">
+        <name>
+          <text>p2</text>
+        </name>
+      </place>
+      <place id="p5">
+        <name>
+          <text>p5</text>
+        </name>
+      </place>
+      <place id="p13">
+        <name>
+          <text>p13</text>
+        </name>
+      </place>
+      <place id="p20">
+        <name>
+          <text>p20</text>
+        </name>
+      </place>
+      <place id="p26">
+        <name>
+          <text>p26</text>
+        </name>
+      </place>
+      <transition id="Vendor creates invoice">
+        <name>
+          <text>Vendor creates invoice</text>
+        </name>
+      </transition>
+      <transition id="Remove Payment Block">
+        <name>
+          <text>Remove Payment Block</text>
+        </name>
+      </transition>
+      <transition id="SRM: Document Completed">
+        <name>
+          <text>SRM: Document Completed</text>
+        </name>
+      </transition>
+      <transition id="Clear Invoice">
+        <name>
+          <text>Clear Invoice</text>
+        </name>
+      </transition>
+      <transition id="Record Invoice Receipt">
+        <name>
+          <text>Record Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="Change Quantity">
+        <name>
+          <text>Change Quantity</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Requisition Item">
+        <name>
+          <text>Create Purchase Requisition Item</text>
+        </name>
+      </transition>
+      <transition id="Delete Purchase Order Item">
+        <name>
+          <text>Delete Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Cancel Invoice Receipt">
+        <name>
+          <text>Cancel Invoice Receipt</text>
+        </name>
+      </transition>
+      <transition id="SRM: Created">
+        <name>
+          <text>SRM: Created</text>
+        </name>
+      </transition>
+      <transition id="Create Purchase Order Item">
+        <name>
+          <text>Create Purchase Order Item</text>
+        </name>
+      </transition>
+      <transition id="Record Service Entry Sheet">
+        <name>
+          <text>Record Service Entry Sheet</text>
+        </name>
+      </transition>
+      <transition id="SRM: Complete">
+        <name>
+          <text>SRM: Complete</text>
+        </name>
+      </transition>
+      <transition id="Change Price">
+        <name>
+          <text>Change Price</text>
+        </name>
+      </transition>
+      <transition id="SRM: In Transfer to Execution Syst.">
+        <name>
+          <text>SRM: In Transfer to Execution Syst.</text>
+        </name>
+      </transition>
+      <transition id="Record Goods Receipt">
+        <name>
+          <text>Record Goods Receipt</text>
+        </name>
+      </transition>
+      <transition id="Change Approval for Purchase Order">
+        <name>
+          <text>Change Approval for Purchase Order</text>
+        </name>
+      </transition>
+      <transition id="SRM: Awaiting Approval">
+        <name>
+          <text>SRM: Awaiting Approval</text>
+        </name>
+      </transition>
+      <transition id="__end__">
+        <name>
+          <text>__end__</text>
+        </name>
+      </transition>
+      <transition id="__start__">
+        <name>
+          <text>__start__</text>
+        </name>
+      </transition>
+      <transition id="Receive Order Confirmation">
+        <name>
+          <text>Receive Order Confirmation</text>
+        </name>
+      </transition>
+      <arc id="1833533361408" source="p6" target="Record Invoice Receipt"/>
+      <arc id="1833533363328" source="p1" target="Cancel Invoice Receipt"/>
+      <arc id="1833533358720" source="p5" target="__end__"/>
+      <arc id="1833533366016" source="Change Price" target="p2"/>
+      <arc id="1833533368704" source="Remove Payment Block" target="p25"/>
+      <arc id="1833533370624" source="Create Purchase Order Item" target="p31"/>
+      <arc id="1833533371008" source="Create Purchase Order Item" target="p30"/>
+      <arc id="1833533371920" source="Receive Order Confirmation" target="p27"/>
+      <arc id="1833533362704" source="Record Invoice Receipt" target="p7"/>
+      <arc id="1833533361552" source="Record Invoice Receipt" target="p8"/>
+      <arc id="1833533360400" source="p7" target="__end__"/>
+      <arc id="1833533359248" source="p14" target="__end__"/>
+      <arc id="1833533366160" source="p16" target="Change Price"/>
+      <arc id="1833533367696" source="__start__" target="p22"/>
+      <arc id="1833533368464" source="p8" target="Remove Payment Block"/>
+      <arc id="1833533370000" source="p29" target="Record Goods Receipt"/>
+      <arc id="1833533370384" source="p20" target="Create Purchase Order Item"/>
+      <arc id="1833533370768" source="Create Purchase Order Item" target="p6"/>
+      <arc id="1833533362848" source="p3" target="SRM: Awaiting Approval"/>
+      <arc id="1833533361696" source="SRM: Awaiting Approval" target="p4"/>
+      <arc id="1833533364384" source="p1" target="Change Approval for Purchase Order"/>
+      <arc id="1833533364768" source="Cancel Invoice Receipt" target="p9"/>
+      <arc id="1833533365152" source="p11" target="__end__"/>
+      <arc id="1833533367072" source="Create Purchase Requisition Item" target="p20"/>
+      <arc id="1833533366304" source="p1" target="__start__"/>
+      <arc id="1833533367456" source="__start__" target="p19"/>
+      <arc id="1833533368992" source="p26" target="Delete Purchase Order Item"/>
+      <arc id="1833533371296" source="Create Purchase Order Item" target="p15"/>
+      <arc id="1833533362992" source="__end__" target="p2"/>
+      <arc id="1833533366448" source="p17" target="SRM: Created"/>
+      <arc id="1833533366832" source="p19" target="Create Purchase Requisition Item"/>
+      <arc id="1833533367216" source="Vendor creates invoice" target="p2"/>
+      <arc id="1833533368368" source="p24" target="Record Service Entry Sheet"/>
+      <arc id="1833533368752" source="Remove Payment Block" target="p14"/>
+      <arc id="1833533369136" source="p27" target="Delete Purchase Order Item"/>
+      <arc id="1833533370288" source="Record Goods Receipt" target="p13"/>
+      <arc id="1833533371056" source="Create Purchase Order Item" target="p12"/>
+      <arc id="1833533360832" source="p10" target="__end__"/>
+      <arc id="1833533359680" source="p9" target="__end__"/>
+      <arc id="1833533367360" source="__start__" target="p21"/>
+      <arc id="1833533367744" source="__start__" target="p17"/>
+      <arc id="1833533368512" source="SRM: In Transfer to Execution Syst." target="p2"/>
+      <arc id="1833533369664" source="p18" target="SRM: Complete"/>
+      <arc id="1833533371968" source="p25" target="Clear Invoice"/>
+      <arc id="1833533371680" source="Receive Order Confirmation" target="p29"/>
+      <arc id="1833533361744" source="Change Approval for Purchase Order" target="p5"/>
+      <arc id="1833533359824" source="Change Quantity" target="p2"/>
+      <arc id="1833533366736" source="SRM: Created" target="p18"/>
+      <arc id="1833533369424" source="p28" target="SRM: In Transfer to Execution Syst."/>
+      <arc id="1833533370960" source="Create Purchase Order Item" target="p16"/>
+      <arc id="1833533371344" source="p4" target="SRM: Document Completed"/>
+      <arc id="1833533371728" source="Receive Order Confirmation" target="p23"/>
+      <arc id="1833533358816" source="p13" target="__end__"/>
+      <arc id="1833533368032" source="p23" target="Vendor creates invoice"/>
+      <arc id="1833533370336" source="p21" target="Create Purchase Order Item"/>
+      <arc id="1833533370720" source="Create Purchase Order Item" target="p26"/>
+      <arc id="1833533371488" source="SRM: Document Completed" target="p28"/>
+      <arc id="1833533360496" source="p12" target="__end__"/>
+      <arc id="1833533358192" source="p15" target="Change Quantity"/>
+      <arc id="1833533367792" source="p22" target="Vendor creates invoice"/>
+      <arc id="1833533368176" source="Record Service Entry Sheet" target="p2"/>
+      <arc id="1833533369328" source="Delete Purchase Order Item" target="p11"/>
+      <arc id="1833533369712" source="SRM: Complete" target="p3"/>
+      <arc id="1833533370096" source="p30" target="Record Goods Receipt"/>
+      <arc id="1833533371248" source="Create Purchase Order Item" target="p24"/>
+      <arc id="1833533371632" source="p31" target="Receive Order Confirmation"/>
+      <arc id="1833533372016" source="Clear Invoice" target="p10"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="p2">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
